@@ -1,0 +1,637 @@
+{
+  "settings": {
+    "restaurantName": "مطاعم مندي حضرموت - حماة",
+    "phoneDisplay": "0996 406 257",
+    "whatsapp": "963996406257",
+    "instagram": "https://www.instagram.com/hadramout.sy",
+    "currencyLabel": "ل.س",
+    "menuNotice": ""
+  },
+  "meta": {
+    "adminNote": "تم تحديث أسعار المناسف وتفعيل اختيارات منسف الدجاج (4 اختيارات) والخصومات.",
+    "updatedAt": "2026-12-30T02:20:00+03:00"
+  },
+  "categories": [
+    {
+      "id": "meat",
+      "ar": "اللحوم",
+      "note": "تُقدّم جميع وجبات اللحوم مع الرز والسحاوق"
+    },
+    {
+      "id": "chicken",
+      "ar": "الدجاج",
+      "note": "اختر الربع أو النصف من داخل الصنف"
+    },
+    {
+      "id": "mansaf",
+      "ar": "المناسف",
+      "note": "اختر الحجم ونوع الرز المناسب لعدد الأشخاص"
+    },
+    {
+      "id": "appetizers",
+      "ar": "المقبلات والمشروبات",
+      "note": ""
+    }
+  ],
+  "dishes": [
+    {
+      "id": "meat_mandi",
+      "cat": "meat",
+      "ar": "مندي لحم",
+      "desc": "قطعة لحم مندي خروف تقدم مع الرز والسحاوق",
+      "price": 1500,
+      "discountPrice": 1350,
+      "note": "الأكثر طلباً",
+      "available": true,
+      "imageFit": "cover",
+      "images": [
+        "./dishes/meat_mandi_1.webp",
+        "./dishes/meat_mandi_2.webp"
+      ]
+    },
+    {
+      "id": "jordan_mansaf",
+      "cat": "meat",
+      "ar": "منسف أردني",
+      "desc": "قطعة لحم خروف مطبوخة بالجميد الكركي الأصلي مع الرز والجميد والخضار",
+      "price": 1600,
+      "discountPrice": null,
+      "note": "جميد كركي أصلي",
+      "available": true,
+      "imageFit": "cover",
+      "images": [
+        "./dishes/jordan_mansaf_1.webp",
+        "./dishes/jordan_mansaf_2.webp"
+      ]
+    },
+    {
+      "id": "meat_madfoun",
+      "cat": "meat",
+      "ar": "مدفون لحم",
+      "desc": "قطعة لحم خروف مدفون تقدم مع الرز والسحاوق",
+      "price": 1500,
+      "discountPrice": null,
+      "note": "",
+      "available": true,
+      "imageFit": "cover",
+      "images": [
+        "./dishes/meat_madfoun_1.webp",
+        "./dishes/meat_madfoun_2.webp"
+      ]
+    },
+    {
+      "id": "spicy_meat_madfoun",
+      "cat": "meat",
+      "ar": "مدفون لحم - سبايسي",
+      "desc": "قطعة لحم خروف مدفون حارة تقدم مع الرز والسحاوق",
+      "price": 1500,
+      "discountPrice": null,
+      "note": "حار 🌶️",
+      "available": true,
+      "imageFit": "cover",
+      "images": [
+        "./dishes/spicy_meat_madfoun_1.webp",
+        "./dishes/spicy_meat_madfoun_2.webp"
+      ]
+    },
+    {
+      "id": "meat_zerbian",
+      "cat": "meat",
+      "ar": "زربيان لحم",
+      "desc": "لحم خروف مع الرز والبصل المكرمل ببهارات الزربيان العدنية",
+      "price": 1500,
+      "discountPrice": null,
+      "note": "",
+      "available": true,
+      "imageFit": "cover",
+      "images": [
+        "./dishes/meat_zerbian_1.webp",
+        "./dishes/meat_zerbian_2.webp"
+      ]
+    },
+    {
+      "id": "meat_frikeh",
+      "cat": "meat",
+      "ar": "رز وفريكة باللحم",
+      "desc": "قطعة لحم خروف تقدم مع الرز والفريكة والصلصة",
+      "price": 1500,
+      "discountPrice": null,
+      "note": "",
+      "available": true,
+      "imageFit": "cover",
+      "images": [
+        "./dishes/meat_frikeh_1.webp",
+        "./dishes/meat_frikeh_2.webp"
+      ]
+    },
+    {
+      "id": "meat_kabsah",
+      "cat": "meat",
+      "ar": "كبسة لحم",
+      "desc": "قطعة لحم خروف تقدم مع رز الكبسة والسحاوق",
+      "price": 1500,
+      "discountPrice": null,
+      "note": "",
+      "available": true,
+      "imageFit": "cover",
+      "images": [
+        "./dishes/meat_kabsah_1.webp",
+        "./dishes/meat_kabsah_2.webp"
+      ]
+    },
+    {
+      "id": "meat_fahsa",
+      "cat": "meat",
+      "ar": "فحسة لحم",
+      "desc": "لحم مع صلصة وتوابل يمنية خاصة بالفخار تقدم مع الخبز",
+      "price": 1250,
+      "discountPrice": null,
+      "note": "تُقدّم ساخنة بالفخار مع الخبز",
+      "available": true,
+      "imageFit": "cover",
+      "images": [
+        "./dishes/meat_fahsa_1.webp",
+        "./dishes/meat_fahsa_2.webp"
+      ]
+    },
+    {
+      "id": "chicken_mandi",
+      "cat": "chicken",
+      "ar": "مندي دجاج",
+      "desc": "دجاج مندي متبّل ومشوي على الطريقة اليمنية مع الرز والسحاوق",
+      "price": 500,
+      "discountPrice": null,
+      "variants": [
+        {
+          "label": "ربع دجاجة",
+          "price": 500,
+          "discountPrice": null
+        },
+        {
+          "label": "نصف دجاجة",
+          "price": 950,
+          "discountPrice": 850
+        }
+      ],
+      "note": "",
+      "available": true,
+      "imageFit": "cover",
+      "images": [
+        "./dishes/chicken_mandi_1.webp",
+        "./dishes/chicken_mandi_2.webp"
+      ]
+    },
+    {
+      "id": "chicken_madfoun",
+      "cat": "chicken",
+      "ar": "مدفون دجاج",
+      "desc": "دجاج مدفون ببهارات خاصة بالقصدير مع الرز والسحاوق",
+      "price": 500,
+      "discountPrice": null,
+      "variants": [
+        {
+          "label": "ربع دجاجة",
+          "price": 500,
+          "discountPrice": null
+        },
+        {
+          "label": "نصف دجاجة",
+          "price": 950,
+          "discountPrice": null
+        }
+      ],
+      "note": "",
+      "available": true,
+      "imageFit": "cover",
+      "images": [
+        "./dishes/chicken_madfoun_1.webp",
+        "./dishes/chicken_madfoun_2.webp"
+      ]
+    },
+    {
+      "id": "spicy_chicken_madfoun",
+      "cat": "chicken",
+      "ar": "مدفون دجاج سبايسي",
+      "desc": "دجاج مدفون حار ببهارات خاصة بالقصدير مع الرز والسحاوق",
+      "price": 500,
+      "discountPrice": null,
+      "variants": [
+        {
+          "label": "ربع دجاجة",
+          "price": 500,
+          "discountPrice": null
+        },
+        {
+          "label": "نصف دجاجة",
+          "price": 950,
+          "discountPrice": null
+        }
+      ],
+      "note": "حار 🌶️",
+      "available": true,
+      "imageFit": "cover",
+      "images": [
+        "./dishes/spicy_chicken_madfoun_1.webp",
+        "./dishes/spicy_chicken_madfoun_2.webp"
+      ]
+    },
+    {
+      "id": "chicken_hadrami",
+      "cat": "chicken",
+      "ar": "دجاج حضرمي",
+      "desc": "دجاج مشوي ببهارات خاصة يقدم مع الرز والسحاوق",
+      "price": 550,
+      "discountPrice": null,
+      "variants": [
+        {
+          "label": "ربع دجاجة",
+          "price": 550,
+          "discountPrice": null
+        },
+        {
+          "label": "نصف دجاجة",
+          "price": 1000,
+          "discountPrice": null
+        }
+      ],
+      "note": "",
+      "available": true,
+      "imageFit": "cover",
+      "images": [
+        "./dishes/chicken_hadrami_1.webp",
+        "./dishes/chicken_hadrami_2.webp"
+      ]
+    },
+    {
+      "id": "chicken_zerbian",
+      "cat": "chicken",
+      "ar": "زربيان دجاج",
+      "desc": "دجاج مع الرز والبصل المكرمل ببهارات الزربيان العدنية",
+      "price": 500,
+      "discountPrice": null,
+      "variants": [
+        {
+          "label": "ربع دجاجة",
+          "price": 500,
+          "discountPrice": null
+        },
+        {
+          "label": "نصف دجاجة",
+          "price": 950,
+          "discountPrice": null
+        }
+      ],
+      "note": "",
+      "available": true,
+      "imageFit": "cover",
+      "images": [
+        "./dishes/chicken_zerbian_1.webp",
+        "./dishes/chicken_zerbian_2.webp"
+      ]
+    },
+    {
+      "id": "chicken_frikeh",
+      "cat": "chicken",
+      "ar": "رز وفريكة بالدجاج",
+      "desc": "دجاج محمر يقدم مع الرز والفريكة والصلصة",
+      "price": 550,
+      "discountPrice": null,
+      "variants": [
+        {
+          "label": "ربع دجاجة",
+          "price": 550,
+          "discountPrice": null
+        },
+        {
+          "label": "نصف دجاجة",
+          "price": 1000,
+          "discountPrice": null
+        }
+      ],
+      "note": "",
+      "available": true,
+      "imageFit": "cover",
+      "images": [
+        "./dishes/chicken_frikeh_1.webp",
+        "./dishes/chicken_frikeh_2.webp"
+      ]
+    },
+    {
+      "id": "chicken_kabsah",
+      "cat": "chicken",
+      "ar": "كبسة دجاج",
+      "desc": "دجاج محمر يقدم مع رز الكبسة والسحاوق",
+      "price": 500,
+      "discountPrice": null,
+      "variants": [
+        {
+          "label": "ربع دجاجة",
+          "price": 500,
+          "discountPrice": null
+        },
+        {
+          "label": "نصف دجاجة",
+          "price": 950,
+          "discountPrice": null
+        }
+      ],
+      "note": "",
+      "available": true,
+      "imageFit": "cover",
+      "images": [
+        "./dishes/chicken_kabsah_1.webp",
+        "./dishes/chicken_kabsah_2.webp"
+      ]
+    },
+    {
+      "id": "mansaf_chicken",
+      "cat": "mansaf",
+      "ar": "منسف دجاج",
+      "desc": "دجاج ورز حسب الرغبة (مندي - مدفون - كبسة - رز وفريكة) مع السحاوق والمكسرات",
+      "price": 500,
+      "discountPrice": null,
+      "variants": [
+        {
+          "label": "ربع دجاجة",
+          "price": 500,
+          "discountPrice": null
+        },
+        {
+          "label": "نصف دجاجة",
+          "price": 950,
+          "discountPrice": null
+        },
+        {
+          "label": "دجاجة كاملة",
+          "price": 1700,
+          "discountPrice": null
+        },
+        {
+          "label": "دجاجتين",
+          "price": 3300,
+          "discountPrice": 3000
+        }
+      ],
+      "riceOptions": [
+        "مندي",
+        "مدفون",
+        "كبسة",
+        "رز وفريكة"
+      ],
+      "note": "متوفر بـ 4 أحجام من ربع دجاجة حتى دجاجتين",
+      "available": true,
+      "imageFit": "cover",
+      "images": [
+        "./dishes/mansaf_chicken_1.webp",
+        "./dishes/mansaf_chicken_2.webp"
+      ]
+    },
+    {
+      "id": "mansaf_meat",
+      "cat": "mansaf",
+      "ar": "منسف لحم ملكي",
+      "desc": "لحم خروف ورز حسب الرغبة (مندي - مدفون - كبسة - رز وفريكة)",
+      "price": 4500,
+      "discountPrice": null,
+      "variants": [
+        {
+          "label": "3 أشخاص",
+          "price": 4500,
+          "discountPrice": null
+        },
+        {
+          "label": "4 أشخاص",
+          "price": 6000,
+          "discountPrice": null
+        },
+        {
+          "label": "5 أشخاص",
+          "price": 7500,
+          "discountPrice": 7000
+        }
+      ],
+      "riceOptions": [
+        "مندي",
+        "مدفون",
+        "كبسة",
+        "رز وفريكة"
+      ],
+      "note": "يُقدّم مع المكسرات والسحاوق",
+      "available": true,
+      "imageFit": "cover",
+      "images": [
+        "./dishes/mansaf_meat_1.webp",
+        "./dishes/mansaf_meat_2.webp"
+      ]
+    },
+    {
+      "id": "mansaf_jordan_group",
+      "cat": "mansaf",
+      "ar": "منسف أردني (مناسف)",
+      "desc": "حسب عدد الأشخاص — 1600 للشخص الواحد مع الجميد الكركي",
+      "price": 1600,
+      "discountPrice": null,
+      "perPerson": true,
+      "note": "اختر عدد الأشخاص من داخل الصنف",
+      "available": true,
+      "imageFit": "cover",
+      "images": [
+        "./dishes/mansaf_jordan_group_1.webp",
+        "./dishes/mansaf_jordan_group_2.webp"
+      ]
+    },
+    {
+      "id": "shoulder_neck",
+      "cat": "mansaf",
+      "ar": "كتف مع رقبة",
+      "desc": "مندي - كبسة - رز وفريكة • حسب الوزن",
+      "price": null,
+      "discountPrice": null,
+      "weightLabel": "حسب الوزن • تواصي قبل 4 ساعات",
+      "riceOptions": [
+        "مندي",
+        "كبسة",
+        "رز وفريكة"
+      ],
+      "note": "تواصي قبل 4 ساعات",
+      "available": true,
+      "imageFit": "cover",
+      "images": [
+        "./dishes/shoulder_neck_1.webp",
+        "./dishes/shoulder_neck_2.webp"
+      ]
+    },
+    {
+      "id": "whole_lamb",
+      "cat": "mansaf",
+      "ar": "خروف نعيمي مفطح",
+      "desc": "خروف نعيمي كامل مشوي على الرز الفاخر • السعر حسب الوزن",
+      "price": null,
+      "discountPrice": null,
+      "weightLabel": "حسب الوزن • تواصي قبل بيوم",
+      "note": "التواصي قبل بيوم",
+      "available": true,
+      "imageFit": "cover",
+      "images": [
+        "./dishes/whole_lamb_1.webp",
+        "./dishes/whole_lamb_2.webp"
+      ]
+    },
+    {
+      "id": "oriental_salad",
+      "cat": "appetizers",
+      "ar": "سلطة شرقية",
+      "desc": "خضار طازجة مقطّعة بتتبيلة شرقية منعشة",
+      "price": 200,
+      "discountPrice": null,
+      "variants": [
+        {
+          "label": "صغير",
+          "price": 200,
+          "discountPrice": null
+        },
+        {
+          "label": "كبير",
+          "price": 300,
+          "discountPrice": null
+        }
+      ],
+      "note": "",
+      "available": true,
+      "imageFit": "cover",
+      "images": [
+        "./dishes/oriental_salad_1.webp",
+        "./dishes/oriental_salad_2.webp"
+      ]
+    },
+    {
+      "id": "fattoush",
+      "cat": "appetizers",
+      "ar": "سلطة فتوش",
+      "desc": "خضار طازجة مع خبز محمّص وتتبيلة دبس الرمان",
+      "price": 250,
+      "discountPrice": null,
+      "variants": [
+        {
+          "label": "صغير",
+          "price": 250,
+          "discountPrice": null
+        },
+        {
+          "label": "كبير",
+          "price": 350,
+          "discountPrice": null
+        }
+      ],
+      "note": "",
+      "available": true,
+      "imageFit": "cover",
+      "images": [
+        "./dishes/fattoush_1.webp",
+        "./dishes/fattoush_2.webp"
+      ]
+    },
+    {
+      "id": "arugula_salad",
+      "cat": "appetizers",
+      "ar": "سلطة جرجير",
+      "desc": "أوراق جرجير طازجة مع بصل وطماطم وتتبيلة خاصة",
+      "price": 250,
+      "discountPrice": null,
+      "variants": [
+        {
+          "label": "صغير",
+          "price": 250,
+          "discountPrice": null
+        },
+        {
+          "label": "كبير",
+          "price": 350,
+          "discountPrice": null
+        }
+      ],
+      "note": "",
+      "available": true,
+      "imageFit": "cover",
+      "images": [
+        "./dishes/arugula_salad_1.webp",
+        "./dishes/arugula_salad_2.webp"
+      ]
+    },
+    {
+      "id": "cucumber_yogurt",
+      "cat": "appetizers",
+      "ar": "خيار بلبن",
+      "desc": "لبن زبادي طازج مع خيار ونعناع يابس",
+      "price": 200,
+      "discountPrice": null,
+      "note": "",
+      "available": true,
+      "imageFit": "cover",
+      "images": [
+        "./dishes/cucumber_yogurt_1.webp",
+        "./dishes/cucumber_yogurt_2.webp"
+      ]
+    },
+    {
+      "id": "mtabbal",
+      "cat": "appetizers",
+      "ar": "متبل",
+      "desc": "باذنجان مشوي مهروس مع الطحينة وزيت الزيتون",
+      "price": 250,
+      "discountPrice": null,
+      "note": "",
+      "available": true,
+      "imageFit": "cover",
+      "images": [
+        "./dishes/mtabbal_1.webp",
+        "./dishes/mtabbal_2.webp"
+      ]
+    },
+    {
+      "id": "hummus",
+      "cat": "appetizers",
+      "ar": "حمّص",
+      "desc": "حمّص بالطحينة وزيت الزيتون",
+      "price": 250,
+      "discountPrice": null,
+      "note": "",
+      "available": true,
+      "imageFit": "cover",
+      "images": [
+        "./dishes/hummus_1.webp",
+        "./dishes/hummus_2.webp"
+      ]
+    },
+    {
+      "id": "soft_drinks",
+      "cat": "appetizers",
+      "ar": "مشروبات غازية",
+      "desc": "مشروب غازي بارد",
+      "price": 80,
+      "discountPrice": null,
+      "note": "",
+      "available": true,
+      "imageFit": "cover",
+      "images": [
+        "./dishes/soft_drinks_1.webp",
+        "./dishes/soft_drinks_2.webp"
+      ]
+    },
+    {
+      "id": "ayran",
+      "cat": "appetizers",
+      "ar": "لبن عيران",
+      "desc": "لبن عيران بارد ومنعش",
+      "price": 80,
+      "discountPrice": null,
+      "note": "",
+      "available": true,
+      "imageFit": "cover",
+      "images": [
+        "./dishes/ayran_1.webp",
+        "./dishes/ayran_2.webp"
+      ]
+    }
+  ]
+}
