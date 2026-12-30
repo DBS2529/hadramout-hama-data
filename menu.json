@@ -9,7 +9,7 @@
   },
   "meta": {
     "adminNote": "تم تحديث أسعار المناسف وتفعيل اختيارات منسف الدجاج (4 اختيارات) والخصومات.",
-    "updatedAt": "2026-12-30T02:20:00+03:00"
+    "updatedAt": "2026-12-30T20:26:00+03:00"
   },
   "categories": [
     {
@@ -45,8 +45,8 @@
       "available": true,
       "imageFit": "cover",
       "images": [
-        "./dishes/meat_mandi_1.webp",
-        "./dishes/meat_mandi_2.webp"
+        "https://i.postimg.cc/4dy2G3nd/meat-mandi-1.webp",
+        "https://i.postimg.cc/ydGQ8zSN/meat-mandi-2.webp"
       ]
     },
     {
@@ -60,8 +60,8 @@
       "available": true,
       "imageFit": "cover",
       "images": [
-        "./dishes/jordan_mansaf_1.webp",
-        "./dishes/jordan_mansaf_2.webp"
+        "https://i.postimg.cc/nr6P0tFj/jordan-mansaf-1.webp",
+        "https://i.postimg.cc/T2SFRnrc/jordan-mansaf-2.webp"
       ]
     },
     {
@@ -75,8 +75,8 @@
       "available": true,
       "imageFit": "cover",
       "images": [
-        "./dishes/meat_madfoun_1.webp",
-        "./dishes/meat_madfoun_2.webp"
+        "https://i.postimg.cc/Gpqg6DLj/meat-madfoun-1.webp",
+        "https://i.postimg.cc/Y90D7S0Z/meat-madfoun-2.webp"
       ]
     },
     {
@@ -90,8 +90,8 @@
       "available": true,
       "imageFit": "cover",
       "images": [
-        "./dishes/spicy_meat_madfoun_1.webp",
-        "./dishes/spicy_meat_madfoun_2.webp"
+        "https://i.postimg.cc/Kc6b06s1/spicy-meat-madfoun-1.webp",
+        "https://i.postimg.cc/J7f8pfdQ/spicy-meat-madfoun-2.webp"
       ]
     },
     {
@@ -105,8 +105,8 @@
       "available": true,
       "imageFit": "cover",
       "images": [
-        "./dishes/meat_zerbian_1.webp",
-        "./dishes/meat_zerbian_2.webp"
+        "https://i.postimg.cc/3RqSxHDZ/meat-zerbian-1.webp",
+        "https://i.postimg.cc/d3TW7S8H/meat-zerbian-2.webp"
       ]
     },
     {
@@ -120,8 +120,8 @@
       "available": true,
       "imageFit": "cover",
       "images": [
-        "./dishes/meat_frikeh_1.webp",
-        "./dishes/meat_frikeh_2.webp"
+        "https://i.postimg.cc/CxCQHtWY/meat-frikeh-1.webp",
+        "https://i.postimg.cc/t4dMtfLg/meat-frikeh-2.webp"
       ]
     },
     {
@@ -135,8 +135,8 @@
       "available": true,
       "imageFit": "cover",
       "images": [
-        "./dishes/meat_kabsah_1.webp",
-        "./dishes/meat_kabsah_2.webp"
+        "https://i.postimg.cc/FK9nPp4F/meat-kabsah-1.webp",
+        "https://i.postimg.cc/Jh1dTxLX/meat-kabsah-2.webp"
       ]
     },
     {
@@ -150,8 +150,8 @@
       "available": true,
       "imageFit": "cover",
       "images": [
-        "./dishes/meat_fahsa_1.webp",
-        "./dishes/meat_fahsa_2.webp"
+        "https://i.postimg.cc/rwGPCb7g/meat-fahsa-1.webp",
+        "https://i.postimg.cc/ht85bwNN/meat-fahsa-2.webp"
       ]
     },
     {
@@ -177,8 +177,8 @@
       "available": true,
       "imageFit": "cover",
       "images": [
-        "./dishes/chicken_mandi_1.webp",
-        "./dishes/chicken_mandi_2.webp"
+        "https://i.postimg.cc/xCp7NzBk/chicken-mandi-1.webp",
+        "https://i.postimg.cc/ZRsgvdX8/chicken-mandi-2.webp"
       ]
     },
     {
@@ -204,8 +204,8 @@
       "available": true,
       "imageFit": "cover",
       "images": [
-        "./dishes/chicken_madfoun_1.webp",
-        "./dishes/chicken_madfoun_2.webp"
+        "https://i.postimg.cc/Ssx3Kr1y/chicken-madfoun-1.webp",
+        "https://i.postimg.cc/qRDY63W4/chicken-madfoun-2.webp"
       ]
     },
     {
@@ -231,8 +231,8 @@
       "available": true,
       "imageFit": "cover",
       "images": [
-        "./dishes/spicy_chicken_madfoun_1.webp",
-        "./dishes/spicy_chicken_madfoun_2.webp"
+        "https://i.postimg.cc/tRKbBKmX/spicy-chicken-madfoun-1.webp",
+        "https://i.postimg.cc/fWGs8Ggy/spicy-chicken-madfoun-2.webp"
       ]
     },
     {
@@ -258,8 +258,8 @@
       "available": true,
       "imageFit": "cover",
       "images": [
-        "./dishes/chicken_hadrami_1.webp",
-        "./dishes/chicken_hadrami_2.webp"
+        "https://i.postimg.cc/R092k9cw/chicken-hadrami-1.webp",
+        "https://i.postimg.cc/q70WP08s/chicken-hadrami-2.webp"
       ]
     },
     {
@@ -285,8 +285,8 @@
       "available": true,
       "imageFit": "cover",
       "images": [
-        "./dishes/chicken_zerbian_1.webp",
-        "./dishes/chicken_zerbian_2.webp"
+        "https://i.postimg.cc/zvLQCf1F/chicken-zerbian-1.webp",
+        "https://i.postimg.cc/j2W1HjrZ/chicken-zerbian-2.webp"
       ]
     },
     {
@@ -312,8 +312,8 @@
       "available": true,
       "imageFit": "cover",
       "images": [
-        "./dishes/chicken_frikeh_1.webp",
-        "./dishes/chicken_frikeh_2.webp"
+        "https://i.postimg.cc/BvsRrsxG/chicken-frikeh-1.webp",
+        "https://i.postimg.cc/nLZNyZvM/chicken-frikeh-2.webp"
       ]
     },
     {
@@ -339,8 +339,8 @@
       "available": true,
       "imageFit": "cover",
       "images": [
-        "./dishes/chicken_kabsah_1.webp",
-        "./dishes/chicken_kabsah_2.webp"
+        "https://i.postimg.cc/JhqSmgqP/chicken-kabsah-1.webp",
+        "https://i.postimg.cc/3RxVwBSt/chicken-kabsah-2.webp"
       ]
     },
     {
@@ -382,8 +382,8 @@
       "available": true,
       "imageFit": "cover",
       "images": [
-        "./dishes/mansaf_chicken_1.webp",
-        "./dishes/mansaf_chicken_2.webp"
+        "https://i.postimg.cc/tRfwXF30/mansaf-chicken-1.webp",
+        "https://i.postimg.cc/MZ4NW17z/mansaf-chicken-2.webp"
       ]
     },
     {
@@ -420,8 +420,8 @@
       "available": true,
       "imageFit": "cover",
       "images": [
-        "./dishes/mansaf_meat_1.webp",
-        "./dishes/mansaf_meat_2.webp"
+        "https://i.postimg.cc/Dw3NGFp1/mansaf-meat-1.webp",
+        "https://i.postimg.cc/131dFP7j/mansaf-meat-2.webp"
       ]
     },
     {
@@ -436,8 +436,8 @@
       "available": true,
       "imageFit": "cover",
       "images": [
-        "./dishes/mansaf_jordan_group_1.webp",
-        "./dishes/mansaf_jordan_group_2.webp"
+        "https://i.postimg.cc/pXF7yyCV/mansaf-jordan-group-1.webp",
+        "https://i.postimg.cc/BQKyttpD/mansaf-jordan-group-2.webp"
       ]
     },
     {
@@ -457,8 +457,8 @@
       "available": true,
       "imageFit": "cover",
       "images": [
-        "./dishes/shoulder_neck_1.webp",
-        "./dishes/shoulder_neck_2.webp"
+        "https://i.postimg.cc/v8gMLYh3/shoulder-neck-1.webp",
+        "https://i.postimg.cc/NG9Y7sDZ/shoulder-neck-2.webp"
       ]
     },
     {
@@ -473,8 +473,8 @@
       "available": true,
       "imageFit": "cover",
       "images": [
-        "./dishes/whole_lamb_1.webp",
-        "./dishes/whole_lamb_2.webp"
+        "https://i.postimg.cc/c4fS2FVT/whole-lamb-1.webp",
+        "https://i.postimg.cc/8PLS9ZqY/whole-lamb-2.webp"
       ]
     },
     {
@@ -500,8 +500,8 @@
       "available": true,
       "imageFit": "cover",
       "images": [
-        "./dishes/oriental_salad_1.webp",
-        "./dishes/oriental_salad_2.webp"
+        "https://i.postimg.cc/YjKdQfR9/oriental-salad-1.webp",
+        "https://i.postimg.cc/rzXf5Cj4/oriental-salad-2.webp"
       ]
     },
     {
@@ -527,8 +527,8 @@
       "available": true,
       "imageFit": "cover",
       "images": [
-        "./dishes/fattoush_1.webp",
-        "./dishes/fattoush_2.webp"
+        "https://i.postimg.cc/90vnJjWg/fattoush-1.webp",
+        "https://i.postimg.cc/mk058Gbq/fattoush-2.webp"
       ]
     },
     {
@@ -554,8 +554,8 @@
       "available": true,
       "imageFit": "cover",
       "images": [
-        "./dishes/arugula_salad_1.webp",
-        "./dishes/arugula_salad_2.webp"
+        "https://i.postimg.cc/7ZSptbT8/arugula-salad-1.webp",
+        "https://i.postimg.cc/LsRGcRzd/arugula-salad-2.webp"
       ]
     },
     {
@@ -569,8 +569,8 @@
       "available": true,
       "imageFit": "cover",
       "images": [
-        "./dishes/cucumber_yogurt_1.webp",
-        "./dishes/cucumber_yogurt_2.webp"
+        "https://i.postimg.cc/PJL7Wqk7/cucumber-yogurt-1.webp",
+        "https://i.postimg.cc/qqtFs7dP/cucumber-yogurt-2.webp"
       ]
     },
     {
@@ -584,8 +584,8 @@
       "available": true,
       "imageFit": "cover",
       "images": [
-        "./dishes/mtabbal_1.webp",
-        "./dishes/mtabbal_2.webp"
+        "https://i.postimg.cc/GtsMBSFb/mtabbal-1.webp",
+        "https://i.postimg.cc/HjD6b4zH/mtabbal-2.webp"
       ]
     },
     {
@@ -599,8 +599,8 @@
       "available": true,
       "imageFit": "cover",
       "images": [
-        "./dishes/hummus_1.webp",
-        "./dishes/hummus_2.webp"
+        "https://i.postimg.cc/L5rbNM9p/hummus-1.webp",
+        "https://i.postimg.cc/zv9c01zz/hummus-2.webp"
       ]
     },
     {
@@ -614,8 +614,8 @@
       "available": true,
       "imageFit": "cover",
       "images": [
-        "./dishes/soft_drinks_1.webp",
-        "./dishes/soft_drinks_2.webp"
+        "https://i.postimg.cc/Vsr1Bf4Q/soft-drinks-1.webp",
+        "https://i.postimg.cc/59Y1q4p2/soft-drinks-2.webp"
       ]
     },
     {
@@ -629,8 +629,8 @@
       "available": true,
       "imageFit": "cover",
       "images": [
-        "./dishes/ayran_1.webp",
-        "./dishes/ayran_2.webp"
+        "https://i.postimg.cc/fbZ1GZxs/ayran-1.webp",
+        "https://i.postimg.cc/dVGzNDTs/ayran-2.webp"
       ]
     }
   ]
